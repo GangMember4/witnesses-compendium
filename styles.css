@@ -720,6 +720,10 @@ a {
   overflow: hidden;
 }
 
+.thesis .section-kicker {
+  color: var(--magenta);
+}
+
 .thesis p {
   max-width: 640px;
   font-size: 18px;
@@ -730,9 +734,9 @@ a {
 
 .ghost {
   position: absolute;
-  right: 0;
-  top: 8%;
-  font-size: clamp(72px, 16vw, 200px);
+  right: 4%;
+  top: 10%;
+  font-size: clamp(56px, 11vw, 148px);
   font-weight: 600;
   letter-spacing: -0.06em;
   color: rgba(238, 236, 228, 0.035);
@@ -806,9 +810,10 @@ a {
 
 @media (max-width: 860px) {
   .nav {
-    padding: 10px 12px;
-    grid-template-columns: auto 1fr auto;
+    display: flex;
+    padding: 10px 10px 10px 12px;
     gap: 8px;
+    justify-content: space-between;
   }
 
   .brand {
