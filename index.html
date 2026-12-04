@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Witnesses — The Compendium</title>
+    <meta
+      name="description"
+      content="100 hand-drawn 1/1 pixel eyes. Each one a specialized witness. The drawing is the brief."
+    />
+    <meta name="theme-color" content="#080809" />
+    <meta property="og:title" content="Witnesses — The Compendium" />
+    <meta
+      property="og:description"
+      content="A read-only archive of 100 hand-drawn 1/1 pixel eyes. Each specialization is the drawing."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        background: #080809;
+        margin: 0;
+      }
+    </style>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="loader" class="loader" role="status" aria-live="polite">
+      <div class="loader-inner">
+        <div class="loader-kicker">Witnesses</div>
+        <div class="loader-eye">
+          <img class="pixel" src="./eyes/004.png" alt="" width="196" height="196" />
+        </div>
+        <div class="loader-status">Observing…</div>
+        <div class="loader-bar" aria-hidden="true"><span></span></div>
+      </div>
+    </div>
+
+    <header class="nav">
+      <a class="brand" href="#observe">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Witnesses
+      </a>
+      <nav class="nav-pills" aria-label="Sections">
+        <a href="#observe" data-nav="observe" class="is-active">Observe</a>
+        <a href="#the-100" data-nav="the-100">The 100</a>
+        <a href="#about" data-nav="about">About</a>
+      </nav>
+      <div class="status-pill">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="label">Read only</span>
+        <span class="status-count">097 / 100</span>
+      </div>
+    </header>
+
+    <main>
+      <section id="observe" class="hero">
+        <div class="net-stage" id="net">
+          <div class="net-wash" aria-hidden="true"></div>
+          <svg class="net-edges" id="edges" aria-hidden="true"></svg>
+          <div id="hashes" aria-hidden="true"></div>
+          <div id="nodes"></div>
+          <div class="net-vignette" aria-hidden="true"></div>
+          <div class="net-fade" aria-hidden="true"></div>
+          <div class="net-grain" aria-hidden="true"></div>
+          <div class="hub-caption">004 · DeathStar</div>
+        </div>
+        <div class="hero-copy">
+          <p class="kicker">The Compendium · 97 of 100</p>
+          <h1>The drawing<br />is the brief.</h1>
+          <p class="lede">
+            100 hand-drawn 1/1 pixel eyes.<br />
+            Each one a specialized witness.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-fill" href="#the-100">Observe →</a>
+            <a class="btn btn-ghost" href="#the-100">The 100</a>
+          </div>
+        </div>
+        <div class="hero-footer">
+          <span>The compendium is observed, not advertised.</span>
+          <button class="pause" id="pause" type="button" aria-pressed="false">
+            Pause motion
+          </button>
+        </div>
+      </section>
+
+      <section id="the-100" class="section">
+        <div class="quilt-wrap">
+          <p class="section-kicker">The 100</p>
+          <h2>Each Witness is a 1/1.</h2>
+          <p class="sub">Hard squares. No frames. The pixel edge is the luxury.</p>
+          <div class="quilt" id="quilt"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section thesis">
+        <span class="ghost" aria-hidden="true">WITNESSES</span>
+        <p class="section-kicker">About</p>
+        <h2>The drawing is the brief.</h2>
+        <p>
+          Every NFT holds a fixed specialization, matched to its visual theme.
+          The eye is not a costume. It is the work.
+        </p>
+        <p>
+          The holder controls that Witness — the observing agent bound to the
+          piece — and shares in the value it generates.
+        </p>
+      </section>
+
+      <section id="mechanics" class="section">
+        <p class="section-kicker">How it works</p>
+        <div class="mechanics">
+          <article class="mech">
+            <div class="num">01</div>
+            <h3>Fixed specialization</h3>
+            <p>
+              Art equals purpose. Each eye is drawn for one mode of observation.
+              The specialization does not change.
+            </p>
+          </article>
+          <article class="mech">
+            <div class="num">02</div>
+            <h3>Ownership of the agent</h3>
+            <p>
+              The NFT is the key. The holder directs that Witness, and no other.
+            </p>
+          </article>
+          <article class="mech">
+            <div class="num">03</div>
+            <h3>Fee share</h3>
+            <p>
+              Usage of the agent and protocol activity return a share of fees
+              to the holder.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>The compendium is observed, not advertised.</span>
+      <span>100 slots · 1 / 1</span>
+    </footer>
+
+    <div class="popover" id="popover" role="dialog" aria-hidden="true"></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
